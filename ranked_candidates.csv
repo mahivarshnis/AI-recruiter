@@ -1,0 +1,101 @@
+rank,candidate_id,name,title,experience,semantic_score,final_score,matched_skills,github_score,response_rate,notice_period,open_to_work,explanation
+1,CAND_0011435,Pooja Bose,Civil Engineer,10.7,0.4932873979175589,1.0166436989587795,Spark,49.6,0.16,90,True,"Ranked highly because of matching technical skills, high GitHub activity, actively open to work."
+2,CAND_0081663,Sai Chowdary,Civil Engineer,8.2,0.4114619094162215,0.9737309547081109,Airflow,45.1,0.17,30,True,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity, short notice period, actively open to work."
+3,CAND_0066374,Kabir Singh,Mechanical Engineer,9.7,0.3730421577259548,0.9365210788629775,,42.6,0.56,90,True,"Ranked highly because of high GitHub activity, good recruiter response rate, actively open to work."
+4,CAND_0035030,Sanjay Dutta,Civil Engineer,12.3,0.2558745365396575,0.9129372682698289,"Airflow, Spark",45.7,0.71,60,True,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate, actively open to work."
+5,CAND_0017487,Ritu Chatterjee,Mechanical Engineer,13.4,0.5933726180763657,0.9096863090381829,,32.5,0.77,60,False,"Ranked highly because of high GitHub activity, good recruiter response rate."
+6,CAND_0014926,Aarohi Pandey,Civil Engineer,4.5,0.2492629062093598,0.8876314531046802,,44.7,0.41,60,True,"Ranked highly because of high GitHub activity, actively open to work."
+7,CAND_0013713,Tanvi Reddy,Mechanical Engineer,10.5,0.1677261969191512,0.8728630984595758,Sql,49.5,0.54,60,False,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate."
+8,CAND_0082298,Dhruv Chowdary,Civil Engineer,14.6,0.0727562057238877,0.835378102861944,,49.0,0.75,60,True,"Ranked highly because of high GitHub activity, good recruiter response rate, actively open to work."
+9,CAND_0025453,Ananya Rao,Civil Engineer,4.8,0.0499567840900816,0.8339783920450409,Airflow,49.6,0.19,30,True,"Ranked highly because of matching technical skills, high GitHub activity, short notice period, actively open to work."
+10,CAND_0062250,Aryan Chopra,Mechanical Engineer,14.5,0.153287236362754,0.8336436181813772,,48.7,0.6,30,False,"Ranked highly because of high GitHub activity, good recruiter response rate, short notice period."
+11,CAND_0037302,Shaurya Chatterjee,Civil Engineer,4.4,0.1349144163428839,0.8234572081714422,Ml,45.7,0.27,60,True,"Ranked highly because of matching technical skills, high GitHub activity, actively open to work."
+12,CAND_0003366,Meera Goyal,Civil Engineer,8.1,0.6136093766407917,0.818804688320396,,21.7,0.2,90,True,"Ranked highly because of ideal 5-9 years experience, high GitHub activity, actively open to work."
+13,CAND_0067532,Jay Trivedi,Mechanical Engineer,5.9,0.0580607769170491,0.8110303884585247,Airflow,48.2,0.45,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity."
+14,CAND_0034542,Anjali Bhatia,Mechanical Engineer,13.1,0.7221540101941066,0.7940770050970535,Ml,18.9,0.1,90,True,"Ranked highly because of strong semantic similarity, matching technical skills, high GitHub activity, actively open to work."
+15,CAND_0034029,Tanya Khanna,Mechanical Engineer,6.6,0.0100648642535752,0.7860324321267876,Spark,46.3,0.63,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity, good recruiter response rate."
+16,CAND_0067456,Suresh Rao,Civil Engineer,13.2,0.053874488073216,0.7749372440366081,,48.5,0.5,60,False,"Ranked highly because of high GitHub activity, good recruiter response rate."
+17,CAND_0029148,Vikram Shetty,Civil Engineer,14.0,0.737416900247986,0.7747084501239931,,13.1,0.35,60,True,"Ranked highly because of strong semantic similarity, high GitHub activity, actively open to work."
+18,CAND_0044254,Tanvi Reddy,Civil Engineer,5.0,0.3789469857912557,0.774473492895628,,32.0,0.25,90,False,"Ranked highly because of ideal 5-9 years experience, high GitHub activity."
+19,CAND_0072841,Diya Iyer,Civil Engineer,14.4,0.6450802523486026,0.7725401261743015,,19.4,0.2,60,True,"Ranked highly because of high GitHub activity, actively open to work."
+20,CAND_0055996,Ritu Gupta,Civil Engineer,9.3,1.0,0.7720000000000001,"Spark, Sql",-1.0,0.3,60,False,"Ranked highly because of excellent semantic match with JD, matching technical skills."
+21,CAND_0083261,Riya Bansal,Civil Engineer,3.4,0.0852262171135009,0.7436131085567506,,38.1,0.78,60,True,"Ranked highly because of high GitHub activity, good recruiter response rate, actively open to work."
+22,CAND_0038200,Sneha Chopra,Civil Engineer,9.3,0.8169382133654288,0.7344691066827146,,-1.0,0.64,90,True,"Ranked highly because of strong semantic similarity, good recruiter response rate, actively open to work."
+23,CAND_0035730,Pari Naidu,Civil Engineer,8.1,0.2470819163630793,0.7325409581815399,Ml,29.7,0.47,30,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity, short notice period."
+24,CAND_0050626,Suresh Malhotra,Mechanical Engineer,10.3,0.4523797022544968,0.7201898511272485,,20.2,0.5,60,False,"Ranked highly because of high GitHub activity, good recruiter response rate."
+25,CAND_0049643,Rohan Agarwal,Civil Engineer,11.9,0.1160973206135835,0.7160486603067919,Spark,42.1,0.26,90,False,"Ranked highly because of matching technical skills, high GitHub activity."
+26,CAND_0011145,Rajesh Vora,Civil Engineer,14.6,0.019156360816499,0.7155781804082496,Airflow,44.9,0.73,90,False,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate."
+27,CAND_0092781,Neha Joshi,Civil Engineer,7.9,0.0713082707981627,0.7116541353990815,Sql,38.4,0.52,90,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity, good recruiter response rate."
+28,CAND_0002863,Nisha Goyal,Civil Engineer,14.2,0.9119627293068504,0.7019813646534253,,-1.0,0.43,30,False,"Ranked highly because of excellent semantic match with JD, short notice period."
+29,CAND_0056779,Anjali Sen,Civil Engineer,8.0,0.8338065542783752,0.6969032771391878,"Airflow, Spark",-1.0,0.15,90,True,"Ranked highly because of strong semantic similarity, ideal 5-9 years experience, matching technical skills, actively open to work."
+30,CAND_0066070,Jay Gupta,Civil Engineer,8.0,0.7155666130843237,0.680783306542162,,-1.0,0.43,60,True,"Ranked highly because of strong semantic similarity, ideal 5-9 years experience, actively open to work."
+31,CAND_0074273,Sneha Trivedi,Civil Engineer,13.3,0.9406245708700532,0.6803122854350266,"Spark, Sql",-1.0,0.23,90,False,"Ranked highly because of excellent semantic match with JD, matching technical skills."
+32,CAND_0060352,Aditya Singh,Mechanical Engineer,13.6,0.0960826999038744,0.6790413499519374,,37.7,0.25,90,True,"Ranked highly because of high GitHub activity, actively open to work."
+33,CAND_0010137,Amit Verma,Civil Engineer,13.5,0.8611638408038971,0.6745819204019485,,-1.0,0.59,90,False,"Ranked highly because of excellent semantic match with JD, good recruiter response rate."
+34,CAND_0078342,Nisha Mishra,Mechanical Engineer,13.0,0.0687334911185253,0.6703667455592628,Ml,37.1,0.65,90,False,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate."
+35,CAND_0048664,Karan Bansal,Civil Engineer,3.6,0.0451707230385238,0.6685853615192621,,41.1,0.22,60,False,Ranked highly because of high GitHub activity.
+36,CAND_0086563,Aditya Patel,Civil Engineer,8.3,0.6846995484543257,0.649349774227163,Airflow,-1.0,0.77,90,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, good recruiter response rate."
+37,CAND_0061524,Vihaan Singh,Civil Engineer,5.9,0.706618496409444,0.6483092482047221,,-1.0,0.5,60,False,"Ranked highly because of strong semantic similarity, ideal 5-9 years experience, good recruiter response rate."
+38,CAND_0089412,Zara Chatterjee,Mechanical Engineer,9.0,0.0917691866523426,0.6428845933261714,,30.9,0.48,90,False,"Ranked highly because of ideal 5-9 years experience, high GitHub activity."
+39,CAND_0016495,Pari Mishra,Civil Engineer,13.9,0.4660916661954637,0.642045833097732,,17.3,0.45,90,False,Ranked highly because of high GitHub activity.
+40,CAND_0017769,Suresh Kapoor,Civil Engineer,5.4,0.7189249335605865,0.6334624667802934,,-1.0,0.29,60,False,"Ranked highly because of strong semantic similarity, ideal 5-9 years experience."
+41,CAND_0031307,Nikhil Mittal,Civil Engineer,14.7,0.3152095769687477,0.626604788484374,Ml,24.1,0.3,60,False,"Ranked highly because of matching technical skills, high GitHub activity."
+42,CAND_0045242,Ayaan Patel,Civil Engineer,14.5,0.7211281371923377,0.621564068596169,,0.8,0.53,60,False,"Ranked highly because of strong semantic similarity, good recruiter response rate."
+43,CAND_0007232,Karan Naidu,Mechanical Engineer,13.1,0.0295362569367583,0.6197681284683793,Sql,33.5,0.21,60,True,"Ranked highly because of matching technical skills, high GitHub activity, actively open to work."
+44,CAND_0029659,Kabir Mehta,Civil Engineer,14.0,0.7214896160650106,0.6167448080325054,Ml,-1.0,0.51,30,False,"Ranked highly because of strong semantic similarity, matching technical skills, good recruiter response rate, short notice period."
+45,CAND_0061954,Pooja Mittal,Civil Engineer,13.5,0.3753483525448899,0.614674176272445,Sql,14.9,0.48,90,True,"Ranked highly because of matching technical skills, high GitHub activity, actively open to work."
+46,CAND_0070208,Anjali Joshi,Civil Engineer,4.1,0.2515064985419677,0.613753249270984,Ml,23.6,0.24,60,False,"Ranked highly because of matching technical skills, high GitHub activity."
+47,CAND_0071423,Jay Chatterjee,Civil Engineer,14.4,0.7880683699928106,0.6080341849964054,,-1.0,0.38,90,False,Ranked highly because of strong semantic similarity.
+48,CAND_0077255,Meera Sethi,Civil Engineer,3.6,0.2154898745526949,0.5997449372763475,"Ml, Sql",19.8,0.61,90,True,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate, actively open to work."
+49,CAND_0079760,Yash Bansal,Civil Engineer,10.1,0.6671567162370664,0.5965783581185333,,-1.0,0.29,60,False,Ranked highly because of .
+50,CAND_0053816,Rohan Sethi,Mechanical Engineer,5.7,0.5978456666962835,0.5919228333481418,,-1.0,0.48,60,False,Ranked highly because of ideal 5-9 years experience.
+51,CAND_0075765,Aditya Saxena,Civil Engineer,5.8,0.4960419073160089,0.5830209536580045,,1.8,0.27,60,True,"Ranked highly because of ideal 5-9 years experience, actively open to work."
+52,CAND_0037369,Krishna Goyal,Civil Engineer,4.2,0.5272502564682497,0.5736251282341249,"Airflow, Spark",-1.0,0.54,60,True,"Ranked highly because of matching technical skills, good recruiter response rate, actively open to work."
+53,CAND_0064501,Rohan Iyengar,Civil Engineer,11.9,0.5663041107619726,0.5681520553809863,,-1.0,0.59,30,False,"Ranked highly because of good recruiter response rate, short notice period."
+54,CAND_0093502,Amit Subramanian,Mechanical Engineer,6.0,0.4431569424137898,0.566578471206895,,-1.0,0.65,60,True,"Ranked highly because of ideal 5-9 years experience, good recruiter response rate, actively open to work."
+55,CAND_0091438,Arjun Mishra,Mechanical Engineer,6.2,0.0370142249004423,0.5665071124502212,Airflow,21.2,0.71,30,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, high GitHub activity, good recruiter response rate, short notice period."
+56,CAND_0081427,Manish Khanna,Civil Engineer,7.0,0.5636081649797653,0.5638040824898827,,-1.0,0.27,30,False,"Ranked highly because of ideal 5-9 years experience, short notice period."
+57,CAND_0064728,Divya Pandey,Civil Engineer,4.7,0.2602991187185459,0.562149559359273,Sql,15.4,0.22,30,False,"Ranked highly because of matching technical skills, high GitHub activity, short notice period."
+58,CAND_0045725,Rohan Reddy,Mechanical Engineer,12.1,0.4721479518889779,0.562073975944489,,-1.0,0.77,60,True,"Ranked highly because of good recruiter response rate, actively open to work."
+59,CAND_0040488,Kabir Joshi,Civil Engineer,12.0,0.3854212945386379,0.558710647269319,Sql,6.0,0.61,90,True,"Ranked highly because of matching technical skills, good recruiter response rate, actively open to work."
+60,CAND_0018932,Aarav Bose,Civil Engineer,11.1,0.3193130689758234,0.5586565344879117,Sql,8.3,0.72,30,False,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate, short notice period."
+61,CAND_0024316,Atharv Naidu,Mechanical Engineer,7.6,0.5294090325290597,0.5577045162645299,Sql,-1.0,0.63,90,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, good recruiter response rate."
+62,CAND_0077253,Tanya Nair,Civil Engineer,8.3,0.5058624199294002,0.5569312099647001,,-1.0,0.59,60,False,"Ranked highly because of ideal 5-9 years experience, good recruiter response rate."
+63,CAND_0022641,Pranav Patel,Civil Engineer,14.4,0.679620669321551,0.5558103346607756,,-1.0,0.4,90,False,Ranked highly because of .
+64,CAND_0006544,Sanjay Malhotra,Civil Engineer,13.6,0.1624877824179904,0.5552438912089953,Airflow,24.9,0.31,90,False,"Ranked highly because of matching technical skills, high GitHub activity."
+65,CAND_0050237,Ela Patel,Mechanical Engineer,4.0,0.5262385195117822,0.5531192597558912,"Airflow, Ml, Sql",-1.0,0.55,90,True,"Ranked highly because of matching technical skills, good recruiter response rate, actively open to work."
+66,CAND_0008054,Ishaan Patel,Civil Engineer,7.9,0.427288221847057,0.5506441109235285,,-1.0,0.57,60,True,"Ranked highly because of ideal 5-9 years experience, good recruiter response rate, actively open to work."
+67,CAND_0047932,Jay Chatterjee,Mechanical Engineer,10.8,0.0839236815108606,0.5489618407554303,Sql,23.1,0.39,60,False,"Ranked highly because of matching technical skills, high GitHub activity."
+68,CAND_0075479,Tanya Khanna,Civil Engineer,13.9,0.6787300984676534,0.5453650492338268,Sql,-1.0,0.25,90,False,Ranked highly because of matching technical skills.
+69,CAND_0016631,Amit Pillai,Civil Engineer,3.9,0.2109158541806337,0.5394579270903168,Airflow,11.7,0.5,30,True,"Ranked highly because of matching technical skills, high GitHub activity, good recruiter response rate, short notice period, actively open to work."
+70,CAND_0047119,Aisha Krishnan,Mechanical Engineer,4.9,0.3965524204948423,0.5392762102474211,Spark,-1.0,0.54,30,True,"Ranked highly because of matching technical skills, good recruiter response rate, short notice period, actively open to work."
+71,CAND_0078915,Jay Mishra,Mechanical Engineer,8.2,0.0853069945152142,0.5356534972576071,,15.4,0.39,30,True,"Ranked highly because of ideal 5-9 years experience, high GitHub activity, short notice period, actively open to work."
+72,CAND_0020208,Kiara Menon,Mechanical Engineer,4.3,0.4856761472410476,0.5348380736205238,,-1.0,0.58,30,False,"Ranked highly because of good recruiter response rate, short notice period."
+73,CAND_0036190,Ira Gupta,Civil Engineer,11.1,0.4868857888317173,0.5274428944158587,,-1.0,0.75,90,False,Ranked highly because of good recruiter response rate.
+74,CAND_0061783,Krishna Chowdary,Civil Engineer,5.8,0.4975120560272046,0.5267560280136023,"Ml, Sql",-1.0,0.48,90,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills."
+75,CAND_0033054,Reyansh Shetty,Mechanical Engineer,5.7,0.4195679216782295,0.5247839608391147,Spark,-1.0,0.7,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, good recruiter response rate."
+76,CAND_0006591,Advik Menon,Mechanical Engineer,5.1,0.4088427021656429,0.5244213510828215,Sql,-1.0,0.75,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills, good recruiter response rate."
+77,CAND_0083757,Om Mittal,Mechanical Engineer,13.5,0.492576556782474,0.524288278391237,"Ml, Sql",-1.0,0.58,90,True,"Ranked highly because of matching technical skills, good recruiter response rate, actively open to work."
+78,CAND_0018334,Ritu Menon,Civil Engineer,5.6,0.3960091924683162,0.5180045962341581,,-1.0,0.55,90,True,"Ranked highly because of ideal 5-9 years experience, good recruiter response rate, actively open to work."
+79,CAND_0032571,Diya Pandey,Mechanical Engineer,13.2,0.1541636711713536,0.5170818355856768,,19.5,0.32,60,False,Ranked highly because of high GitHub activity.
+80,CAND_0032951,Aditya Saxena,Mechanical Engineer,13.0,0.5670109130269729,0.5135054565134864,Ml,-1.0,0.25,60,False,Ranked highly because of matching technical skills.
+81,CAND_0066022,Ela Banerjee,Civil Engineer,14.7,0.5556859213066545,0.5128429606533272,,-1.0,0.62,90,False,Ranked highly because of good recruiter response rate.
+82,CAND_0007744,Siya Khanna,Civil Engineer,3.4,0.0466852993206607,0.5013426496603304,,23.8,0.33,60,False,Ranked highly because of high GitHub activity.
+83,CAND_0088091,Diya Mittal,Mechanical Engineer,4.0,0.3373405656033661,0.500670282801683,"Spark, Sql",-1.0,0.72,30,True,"Ranked highly because of matching technical skills, good recruiter response rate, short notice period, actively open to work."
+84,CAND_0078199,Aarohi Pandey,Mechanical Engineer,4.7,0.4991861676777311,0.49859308383886564,,-1.0,0.28,90,False,Ranked highly because of .
+85,CAND_0000864,Siya Chatterjee,Civil Engineer,14.5,0.4334273043773287,0.4977136521886643,,-1.0,0.56,60,True,"Ranked highly because of good recruiter response rate, actively open to work."
+86,CAND_0013542,Shreya Arora,Civil Engineer,7.5,0.4078753927801166,0.49593769639005825,,-1.0,0.47,60,False,Ranked highly because of ideal 5-9 years experience.
+87,CAND_0038767,Krishna Dalal,Mechanical Engineer,10.6,0.4602231879609348,0.4801115939804674,,-1.0,0.36,90,False,Ranked highly because of .
+88,CAND_0075709,Advaith Banerjee,Mechanical Engineer,12.8,0.5324603988788077,0.47923019943940387,Spark,-1.0,0.21,90,False,Ranked highly because of matching technical skills.
+89,CAND_0081655,Zara Vora,Civil Engineer,14.3,0.0507807135875673,0.47339035679378366,,16.1,0.75,30,False,"Ranked highly because of high GitHub activity, good recruiter response rate, short notice period."
+90,CAND_0052690,Myra Mishra,Civil Engineer,8.3,0.3311348417166826,0.47256742085834136,,0.4,0.48,60,False,Ranked highly because of ideal 5-9 years experience.
+91,CAND_0078168,Sai Mukherjee,Civil Engineer,8.9,0.3803969401520213,0.4701984700760107,"Spark, Sql",-1.0,0.35,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills."
+92,CAND_0072859,Deepak Bhatia,Mechanical Engineer,3.4,0.4154785657164552,0.46473928285822763,Sql,-1.0,0.6,60,False,"Ranked highly because of matching technical skills, good recruiter response rate."
+93,CAND_0092168,Dhruv Bose,Mechanical Engineer,14.2,0.418330007996964,0.462165003998482,Sql,-1.0,0.5,30,False,"Ranked highly because of matching technical skills, good recruiter response rate, short notice period."
+94,CAND_0012683,Advik Bansal,Civil Engineer,8.3,0.3364903834503252,0.46124519172516265,Ml,-1.0,0.48,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills."
+95,CAND_0054225,Pooja Sen,Mechanical Engineer,14.8,0.4198910312850863,0.45794551564254316,Ml,-1.0,0.76,90,False,"Ranked highly because of matching technical skills, good recruiter response rate."
+96,CAND_0075926,Ela Vora,Civil Engineer,5.6,0.3870004927421497,0.45750024637107484,,-1.0,0.34,90,False,Ranked highly because of ideal 5-9 years experience.
+97,CAND_0056744,Aanya Goyal,Civil Engineer,6.5,0.3324939215005216,0.45224696075026083,Spark,-1.0,0.41,60,False,"Ranked highly because of ideal 5-9 years experience, matching technical skills."
+98,CAND_0030035,Rahul Agarwal,Civil Engineer,4.9,0.3470903979902573,0.4485451989951287,,-1.0,0.33,60,False,Ranked highly because of .
+99,CAND_0064700,Manish Kapoor,Civil Engineer,4.3,0.3221200836853874,0.4470600418426937,,-1.0,0.42,90,True,Ranked highly because of actively open to work.
+100,CAND_0031918,Ved Bose,Civil Engineer,8.9,0.1829688926226005,0.4444844463113002,Sql,-1.0,0.73,60,True,"Ranked highly because of ideal 5-9 years experience, matching technical skills, good recruiter response rate, actively open to work."
